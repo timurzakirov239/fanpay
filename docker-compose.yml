@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg15
+    container_name: funpay_ai_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: funpay
+      POSTGRES_PASSWORD: funpay_secret
+      POSTGRES_DB: funpay_ai
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "skills": {
+    "coding-agent": {
+      "source": "openclaw/openclaw",
+      "sourceType": "github",
+      "computedHash": "8f668cf6bc989191e89d84e6dd49076f8b1c84d2ccae29a16bd211c62774ca2e"
+    },
+    "discovery-interview": {
+      "source": "parcadei/Continuous-Claude-v3",
+      "sourceType": "github",
+      "computedHash": "934f3f1a7dd3a35e3a74f5716242ca2642a0efc6bee4f0c5f8b2233d7aefa9f3"
+    },
+    "fix": {
+      "source": "facebook/react",
+      "sourceType": "github",
+      "computedHash": "fbcb5ad8268f75d363f1cc1a1f1b52f35996695d384550b1c2562cdf9c70c881"
+    },
+    "memory-leak-audit": {
+      "source": "microsoft/vscode",
+      "sourceType": "github",
+      "computedHash": "7a0765684514afcb4cb0e4d56a9ec5600f628c54b4097b69f0bcb734a35a4480"
+    },
+    "tdd-workflow": {
+      "source": "affaan-m/everything-claude-code",
+      "sourceType": "github",
+      "computedHash": "b043ab9a253352d5ab49d359cf8f92b9826f6008daf9a9831fd0445c09482df4"
+    }
+  }
+}
