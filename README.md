@@ -1,3 +1,6 @@
+#В разработке
+
+
 # FunPay AI Seller
 
 SaaS-сервис «AI-продавец для FunPay» — автоматически отвечает покупателям 24/7 с помощью LLM, RAG по диалогам и контексту товаров.
@@ -15,7 +18,6 @@ docker-compose up -d
 ```bash
 cd backend
 cp ../.env.example .env
-# Отредактируйте .env при необходимости
 pip install -e "."
 alembic upgrade head
 uvicorn app.main:app --reload
